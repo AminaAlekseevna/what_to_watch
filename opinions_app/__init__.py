@@ -7,4 +7,4 @@ app = Flask(__name__)
 app.config.from_object(Config)
 db = SQLAlchemy(app)
 
-from . import cli_commands, error_handlers, forms, models, views
+from . import cli_commands, error_handlers, forms, models, views # noqa
